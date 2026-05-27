@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Metadata -->
+  <title>Photo Gallery | Hotel Visitors Inn Pokhara</title>
+  <meta name="description" content="Take a look at photos of our clean rooms, lobby, restaurant dining, Lakeside Pokhara surroundings, and the beautiful Annapurna mountain views.">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVBAR
+       ========================================================================== -->
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        VISITORS <span>INN</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="navbar-toggler-icon">
+          <span></span>
+        </div>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-gold" href="contact.html">Book Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       PAGE BANNER
+       ========================================================================== -->
+  <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1920&q=80');">
+    <div class="banner-overlay"></div>
+    <div class="container banner-content text-center">
+      <h1 class="display-4 fw-bold">Photo Gallery</h1>
+      <nav class="breadcrumb-custom">
+        <a href="index.html">Home</a> <span>/</span> Gallery
+      </nav>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       GALLERY FILTERS & MASONRY GRID
+       ========================================================================== -->
+  <section class="section-padding bg-light-theme-fix">
+    <div class="container">
+      <div class="section-title text-center reveal">
+        <span>Our Photo Gallery</span>
+        <h2>A quick look inside our hotel and surroundings</h2>
+      </div>
+
+      <!-- Filters -->
+      <div class="gallery-filters reveal delay-100">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="rooms">Rooms</button>
+        <button class="filter-btn" data-filter="dining">Dining & Restaurant</button>
+        <button class="filter-btn" data-filter="exterior">Lobby & Exterior</button>
+        <button class="filter-btn" data-filter="scenery">Pokhara Scenery</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-grid reveal delay-200">
+        <!-- Item 1: Rooms -->
+        <div class="gallery-item rooms" data-title="Deluxe Mountain View Room" data-category="Rooms">
+          <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Clean double bed room layout" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Deluxe Room Suite</h4>
+            <p>Rooms</p>
+          </div>
+        </div>
+
+        <!-- Item 2: Scenery -->
+        <div class="gallery-item scenery" data-title="Colorful Boating on Fewa Lake" data-category="Pokhara Scenery">
+          <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Colorful boats on Fewa Lake" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Fewa Lake</h4>
+            <p>Pokhara Scenery</p>
+          </div>
+        </div>
+
+        <!-- Item 3: Lobby & Exterior -->
+        <div class="gallery-item exterior" data-title="Boutique Hotel Exterior Facade" data-category="Lobby & Exterior">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Hotel exterior front facade" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Hotel Facade</h4>
+            <p>Lobby & Exterior</p>
+          </div>
+        </div>
+
+        <!-- Item 4: Dining -->
+        <div class="gallery-item dining" data-title="Indoor Restaurant Seating" data-category="Dining">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant dining tables and chairs" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Cozy Restaurant</h4>
+            <p>Dining</p>
+          </div>
+        </div>
+
+        <!-- Item 5: Rooms -->
+        <div class="gallery-item rooms" data-title="Spacious Family Suite Setup" data-category="Rooms">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Family suite room bedding layout" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Family Room Suite</h4>
+            <p>Rooms</p>
+          </div>
+        </div>
+
+        <!-- Item 6: Scenery -->
+        <div class="gallery-item scenery" data-title="Spectacular Annapurna Mountain Range View" data-category="Pokhara Scenery">
+          <img src="https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80" alt="Snowy peaks of Annapurna range" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Annapurna Peaks</h4>
+            <p>Pokhara Scenery</p>
+          </div>
+        </div>
+
+        <!-- Item 7: Dining -->
+        <div class="gallery-item dining" data-title="Fresh Prepared Breakfast Platter" data-category="Dining">
+          <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="Fresh food breakfast layout" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Breakfast Platter</h4>
+            <p>Dining</p>
+          </div>
+        </div>
+
+        <!-- Item 8: Lobby & Exterior -->
+        <div class="gallery-item exterior" data-title="Hotel Lobby Reception Desk" data-category="Lobby & Exterior">
+          <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Lobby reception and sitting chairs" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Lobby Reception</h4>
+            <p>Lobby & Exterior</p>
+          </div>
+        </div>
+
+        <!-- Item 9: Rooms -->
+        <div class="gallery-item rooms" data-title="Standard Cozy Double Bed Room" data-category="Rooms">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Double bed standard room setup" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Cozy Standard Room</h4>
+            <p>Rooms</p>
+          </div>
+        </div>
+
+        <!-- Item 10: Lobby & Exterior -->
+        <div class="gallery-item exterior" data-title="Lakeside Garden Patio Seating" data-category="Lobby & Exterior">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80" alt="Outdoor garden patio seats" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Garden Patio</h4>
+            <p>Lobby & Exterior</p>
+          </div>
+        </div>
+
+        <!-- Item 11: Scenery -->
+        <div class="gallery-item scenery" data-title="Beautiful Lakeside sunset view" data-category="Pokhara Scenery">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Sun setting over the lake and trees" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Lakeside Sunset</h4>
+            <p>Pokhara Scenery</p>
+          </div>
+        </div>
+
+        <!-- Item 12: Scenery -->
+        <div class="gallery-item scenery" data-title="Sunrise over the Himalayas from Sarangkot" data-category="Pokhara Scenery">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Mountain sunrise view" loading="lazy">
+          <div class="gallery-item-overlay">
+            <i class="bi bi-zoom-in"></i>
+            <h4>Sarangkot Sunrise</h4>
+            <p>Pokhara Scenery</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LIGHTBOX MODAL
+       ========================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-close"><i class="bi bi-x-lg"></i></div>
+    <div class="lightbox-arrow lightbox-prev"><i class="bi bi-chevron-left"></i></div>
+    <div class="lightbox-arrow lightbox-next"><i class="bi bi-chevron-right"></i></div>
+    
+    <div class="lightbox-content">
+      <img src="" alt="Lightbox View" class="lightbox-img">
+      <div class="lightbox-caption">
+        <h4 class="lightbox-title">Image Title</h4>
+        <p class="lightbox-desc">Category</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <h3 class="mb-3">VISITORS <span>INN</span></h3>
+          <p class="mb-4">
+            A family-run boutique hotel located in Pokhara, Nepal. We focus on offering clean, comfortable, and peaceful stays for tourists, trekkers, and families at fair prices.
+          </p>
+          <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/9779845478587?text=Hello%20Hotel%20Visitors%20Inn,%20I%20would%20like%20to%20inquire%20about%20booking%20availability." target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="mailto:cnirmal811@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Accommodation</a></li>
+            <li><a href="services.html">Airport Pickup</a></li>
+            <li><a href="services.html">In-House Dining</a></li>
+            <li><a href="services.html">Tours & Guide</a></li>
+            <li><a href="services.html">Hot Water Solar</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-4 col-md-6">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Lakeside Road, Ward No. 6,<br>Pokhara 33700, Nepal</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill"></i>
+              <span>+977 61-460000 / +977 9845478587</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill"></i>
+              <span>cnirmal811@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Hotel Visitors Inn, Pokhara. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       FLOATING WHATSAPP BUTTON
+       ========================================================================== -->
+  <a href="https://wa.me/9779845478587?text=Hello%20Hotel%20Visitors%20Inn,%20I%20would%20like%20to%20inquire%20about%20booking%20availability." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap 5 JS Bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
